@@ -1,0 +1,16 @@
+@font-face {
+    font-family: 'Volkhov';
+    src: url('Volkhov-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Volkhov';
+    src: url('Volkhov-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

@@ -1,0 +1,43 @@
+@font-face {
+    font-family: 'Work Sans';
+    src: url('../fonts/WorkSans/WorkSans-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Work Sans';
+    src: url('../fonts/WorkSans/WorkSans-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Work Sans';
+    src: url('../fonts/WorkSans/WorkSans-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Work Sans';
+    src: url('../fonts/WorkSans/WorkSans-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Work Sans';
+    src: url('../fonts/WorkSans/WorkSans-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+body, input, select, textarea, button, .pr-page-info h1.pr-page-product, .slider-item-price p, p.std-price, .full-width-products-slider-with-only-title .full-width-products-slider-self .products-slider .slider-item-name a, .full-width-big-img.big-image-all-blocks .sl-text-pr p.content-v-4, .full-container-video h3, .additional-text h3, button.submit-dropped-form, .masonry-gallery .item.main-item h4, .masonry-gallery-col-center .gallery-col-center-item:nth-child(1) .item-img .item-text h4, a.result-item-el, p.result-item-el, .search-form input[type="text"] {
+    font-family: 'Work Sans';
+}
